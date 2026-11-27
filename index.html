@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Help Desk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Campus Help Desk</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#help-form">Report an issue</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Need help on campus?</h2>
+      <p>Tell us what is wrong. Wi-Fi, lab computers, student portal or classroom equipment: we will look into it.</p>
+    </section>
+
+    <form id="help-form" novalidate>
+      <label for="email">Your email</label>
+      <input type="email" id="email" name="email" placeholder="name@university.ac.ug" required>
+
+      <label for="issue">Describe your issue</label>
+      <textarea id="issue" name="issue" rows="5" placeholder="Example: The projector in Room B2 does not turn on."></textarea>
+
+      <button type="submit">Submit issue</button>
+
+      <!-- This is the element that shows the message (Task 5) -->
+      <p id="message" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>Campus Help Desk &copy; 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
